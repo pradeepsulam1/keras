@@ -7,7 +7,9 @@ then
     exit 1
 fi
 
+
 base_dir=$(dirname $(dirname $0))
+
 
 echo "Formatting all files..."
 SKIP=api-gen pre-commit run --all-files
