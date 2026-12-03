@@ -1,0 +1,5 @@
+services:
+  app:
+    image: demo:latest
+    environment:
+      - API_SECRET=changeme
